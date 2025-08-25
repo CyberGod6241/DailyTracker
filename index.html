@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DailyTrack</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <!-- <div class="hamburger" id="hamburger">
+      <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+          <rect width="30" height="4" fill="black" />
+          <rect y="13" width="30" height="4" fill="black" />
+          <rect y="26" width="30" height="4" fill="black" />
+      </svg>
+  </div> -->
+  <!-- <nav class="nav-menu hidden" id="main-nav-menu">
+      <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+      </ul>
+  </nav> -->
+  <div class="form-container">
+    <p class="title">Welcome back</p>
+    <form class="form">
+      <input type="email" class="input" placeholder="Email" />
+      <input type="password" class="input" placeholder="Password" />
+      <p class="page-link">
+        <span class="page-link-label">Forgot Password?</span>
+      </p>
+      <button class="form-btn">Log in</button>
+    </form>
+    <p class="sign-up-label">
+      Don't have an account?<span class="sign-up-link">Sign up</span>
+    </p>
+    <div class="buttons-container">
+      <div class="apple-login-button">
+        <svg stroke="currentColor" fill="currentColor" stroke-width="0" class="apple-icon" viewBox="0 0 1024 1024"
+          height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M747.4 535.7c-.4-68.2 30.5-119.6 92.9-157.5-34.9-50-87.7-77.5-157.3-82.8-65.9-5.2-138 38.4-164.4 38.4-27.9 0-91.7-36.6-141.9-36.6C273.1 298.8 163 379.8 163 544.6c0 48.7 8.9 99 26.7 150.8 23.8 68.2 109.6 235.3 199.1 232.6 46.8-1.1 79.9-33.2 140.8-33.2 59.1 0 89.7 33.2 141.9 33.2 90.3-1.3 167.9-153.2 190.5-221.6-121.1-57.1-114.6-167.2-114.6-170.7zm-105.1-305c50.7-60.2 46.1-115 44.6-134.7-44.8 2.6-96.6 30.5-126.1 64.8-32.5 36.8-51.6 82.3-47.5 133.6 48.4 3.7 92.6-21.2 129-63.7z">
+          </path>
+        </svg>
+        <span>Log in with Apple</span>
+      </div>
+      <div class="google-login-button">
+        <svg stroke="currentColor" fill="currentColor" stroke-width="0" version="1.1" x="0px" y="0px"
+          class="google-icon" viewBox="0 0 48 48" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+          <path fill="#FFC107" d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12
+	c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24
+	c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z"></path>
+          <path fill="#FF3D00" d="M6.306,14.691l6.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657
+	C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z"></path>
+          <path fill="#4CAF50" d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36
+	c-5.202,0-9.619-3.317-11.283-7.946l-6.522,5.025C9.505,39.556,16.227,44,24,44z"></path>
+          <path fill="#1976D2" d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.571
+	c0.001-0.001,0.002-0.001,0.003-0.002l6.19,5.238C36.971,39.205,44,34,44,24C44,22.659,43.862,21.35,43.611,20.083z">
+          </path>
+        </svg>
+        <span>Log in with Google</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="dashboard">
+    <header class="dashboard-header">
+      <h1>DailyTrack</h1>
+      <div class="user-info">
+        <span class="user-icon">N</span>
+        <span class="username">Demo</span>
+      </div>
+    </header>
+
+    <nav class="sidebar">
+      <ul class="nav-menu">
+        <li class="list" data-num="1">Dashboard</li>
+        <li class="list" data-num="2">Income</li>
+        <li class="list" data-num="3">Expense</li>
+        <li class="list" data-num="4">Logout</li>
+      </ul>
+    </nav>
+
+    <main class="main-content main-content--1">
+      <section class="balance-section">
+        <div class="balance-card">
+          <h3 class="total--balance">Total Balance</h3>
+          <h2 class="total--balance--amount">₦5,550</h2>
+        </div>
+        <div class="balance-card">
+          <h3 class="total--income">Total Income</h3>
+          <h2 class="total--income--amount">₦20,050</h2>
+        </div>
+        <div class="balance-card">
+          <h3 class="total--expense">Total Expense</h3>
+          <h2 class="total--expense--amount">₦500</h2>
+        </div>
+      </section>
+
+      <section class="transactions-section">
+        <h2>Recent Transactions</h2>
+        <div class="transactions-list">
+          <div class="transaction-item income">
+            <div class="transaction-details">
+              <h4 class="transaction-name">SALARY</h4>
+              <span class="transaction-date">14.08.2025</span>
+            </div>
+            <span class="transaction-amount">+₦15,000</span>
+          </div>
+          <div class="transaction-item expense">
+            <div class="transaction-details">
+              <h4>groceries</h4>
+              <span class="transaction-date">14.08.2025</span>
+            </div>
+            <span class="transaction-amount">-₦3,500</span>
+          </div>
+          <div class="transaction-item expense">
+            <div class="transaction-details">
+              <h4>dash</h4>
+              <span class="transaction-date">13.08.2025</span>
+            </div>
+            <span class="transaction-amount">-₦500</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <main class="main-content main-content--2">
+      <div class="main--income">
+        <div class="Overview--income">
+          <div class="Income--header">
+            <h1>Overall Income Overview</h1>
+            <h3>
+              Track your earnings overtime and analyze income transactions
+            </h3>
+          </div>
+          <!-- From Uiverse.io by bandirevanth -->
+          <button class="custom-btn btn-1">Add Income</button>
+        </div>
+        <div class="income--charts">
+          <h1>Add you first income transaction to get started</h1>
+        </div>
+        <div class="chart-container">
+          <canvas id="myBarChart" width="400" height="100"></canvas>
+        </div>
+      </div>
+      <div class="income--chart">
+        <div class="income--monthly">
+          <canvas id="myBarChartMonth" width="200" height="50"></canvas>
+        </div>
+        <div class="income--list">
+          <div class="transaction-item income">
+            <div class="transaction-details">
+              <h4 class="transaction-name">SALARY</h4>
+              <span class="transaction-date">14.08.2025</span>
+            </div>
+            <span class="transaction-amount">+₦15,000</span>
+          </div>
+        </div>
+      </div>
+    </main>
+    <main class="main-content main-content--3">
+      <div class="main--expense">
+        <div class="Overview--expense">
+          <div class="Expense--header">
+            <h1>Overall Expense Overview</h1>
+            <h3>
+              Track your spending overtime and analyze expenses transactions
+            </h3>
+          </div>
+          <!-- From Uiverse.io by bandirevanth -->
+          <button class="custom-btn btn-3">Add Expen</button>
+        </div>
+        <div class="expense--charts">
+          <h1>Add you first Expense transaction to get started</h1>
+        </div>
+        <div class="chart-container-expense hidden">
+          <canvas id="myBarChartExpense" width="400" height="100"></canvas>
+        </div>
+      </div>
+      <div class="expense--chart">
+        <div class="expense--monthly">
+          <canvas id="myBarChartExpenseList" width="200" height="50"></canvas>
+        </div>
+        <div class="expense--list">
+          <div class="transaction-item expense">
+            <div class="transaction-details">
+              <h4 class="transaction-name">FoodStuff</h4>
+              <span class="transaction-date">14.08.2025</span>
+            </div>
+            <span class="transaction-amount">-₦15,000</span>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div class="modal--background overlay hidden">
+    <div class="modal">
+      <div class="modal--heading">
+        <h3>Add Income</h3>
+        <h1 class="btn--close-modal">X</h1>
+      </div>
+      <div class="modal--body">
+        <div class="modal--source">
+          <label>Source</label>
+          <input type="text" data-slot="input" placeholder="SALARY, FREELANCE etc." id="source" class="source" important/>
+        </div>
+        <div class="modal--amount">
+          <label>Amount</label>
+          <input type="text" data-slot="input" id="amount" class="amount" />
+        </div>
+        <div class="modal--date">
+          <label>Date</label>
+          <input type="date" placeholder="MM/DD/YYYY" id="date" class="date" />
+        </div>
+      </div>
+      <button class="custom-btn btn-2">Add Income</button>
+    </div>
+  </div>
+  <div class="modal--background overlay--expense hidden">
+    <div class="modal--expense">
+      <div class="modal--heading">
+        <h3>Add Expense</h3>
+        <h1 class="btn--close-modal--expense">X</h1>
+      </div>
+      <div class="modal--body">
+        <div class="modal--source">
+          <label>Source</label>
+          <input type="text" data-slot="input" placeholder="FoodStuff, Electricity etc." id="source--expense" class="source--expense" important/>
+        </div>
+        <div class="modal--amount">
+          <label>Amount</label>
+          <input type="text" data-slot="input" id="amount--expense" class="amount--expense" />
+        </div>
+        <div class="modal--date">
+          <label>Date</label>
+          <input type="date" placeholder="MM/DD/YYYY" id="date--expense" class="date--expense" />
+        </div>
+      </div>
+      <button class="custom-btn btn-4">Add Expense</button>
+    </div>
+  </div>
+</body>
+
+</html>
